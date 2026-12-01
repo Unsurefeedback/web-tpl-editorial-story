@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Editorial Story Template</title>
+  </head>
+  <body>
+    <header class="site-header">
+      <a href="#hero" class="brand-mark" id="brand-mark">ATELIER</a>
+    </header>
+
+    <aside class="floating-controls" aria-label="Site controls">
+      <button class="pill-menu-btn" id="menu-open-btn" type="button" aria-expanded="false">
+        <span class="vertical-text">MENU</span>
+      </button>
+      <button class="icon-circle-btn" id="motion-toggle-btn" type="button" title="Toggle smooth scroll">
+        <span class="dot-indicator"></span>
+      </button>
+    </aside>
+
+    <div class="drawer-overlay" id="menu-drawer" aria-hidden="true">
+      <div class="drawer-panel">
+        <div class="drawer-top">
+          <div class="lang-switch" role="group" aria-label="Language switcher">
+            <button type="button" data-lang="zh" class="lang-btn active">ZH</button>
+            <span class="lang-sep">/</span>
+            <button type="button" data-lang="en" class="lang-btn">EN</button>
+          </div>
+          <button type="button" class="close-btn" id="menu-close-btn" aria-label="Close menu">✕</button>
+        </div>
+        <nav class="drawer-nav" id="drawer-nav"></nav>
+        <div class="drawer-footer" id="drawer-footer"></div>
+      </div>
+    </div>
+
+    <main id="smooth-content">
+      <section class="section-hero" id="hero">
+        <div class="hero-bg" id="hero-bg"></div>
+        <div class="hero-inner">
+          <p class="eyebrow" id="hero-eyebrow"></p>
+          <h1 class="hero-title" id="hero-title"></h1>
+          <p class="hero-subtitle" id="hero-subtitle"></p>
+          <button type="button" class="pill-btn hero-play-btn" id="hero-play-btn"></button>
+        </div>
+        <div class="hero-scroll-hint" id="hero-scroll-hint"></div>
+      </section>
+
+      <section class="section-manifesto" id="manifesto">
+        <div class="manifesto-sticky">
+          <p class="eyebrow" id="manifesto-eyebrow"></p>
+          <h2 class="manifesto-headline" id="manifesto-headline"></h2>
+          <p class="manifesto-since" id="manifesto-since"></p>
+        </div>
+      </section>
+
+      <section class="section-people" id="people">
+        <div class="people-grid">
+          <div class="people-sketch" aria-hidden="true">
+            <svg viewBox="0 0 260 360" fill="none" class="arch-svg">
+              <path d="M24 340V84L130 24L236 84V340" stroke="currentColor" stroke-width="1.2" />
+              <path d="M24 140H236M24 205H236M24 270H236" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" />
+              <path d="M84 340V140M176 340V140" stroke="currentColor" stroke-width="1" />
+              <path d="M104 340V270C104 255 115 244 130 244C145 244 156 255 156 270V340" stroke="currentColor" stroke-width="1.2" />
+              <circle cx="130" cy="96" r="24" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </div>
+          <div class="people-content">
+            <p class="eyebrow" id="people-eyebrow"></p>
+            <div class="people-lead" id="people-lead"></div>
+            <p class="people-body" id="people-body"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-interviews" id="interviews">
+        <div class="interviews-inner">
+          <p class="eyebrow" id="interviews-eyebrow"></p>
+          <h2 class="section-title" id="interviews-title"></h2>
+          <button type="button" class="rotating-badge-btn" id="open-interviews-btn" aria-label="Open interviews">
+            <svg viewBox="0 0 200 200" class="rotating-badge-svg">
+              <defs>
+                <path id="badge-circle" d="M 100, 100 m -74, 0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0" />
+              </defs>
+              <text class="badge-text">
+                <textPath href="#badge-circle" id="badge-textpath"></textPath>
+              </text>
+            </svg>
+            <span class="badge-center-icon">▶</span>
+          </button>
+          <p class="interviews-hint" id="interviews-hint"></p>
+        </div>
+      </section>
+
+      <section class="section-timeline" id="timeline">
+        <div class="timeline-header">
+          <p class="eyebrow" id="timeline-eyebrow"></p>
+          <h2 class="section-title" id="timeline-title"></h2>
+        </div>
+
+        <div class="timeline-shell">
+          <aside class="timeline-nav-col">
+            <ul class="timeline-year-nav" id="timeline-year-nav"></ul>
+          </aside>
+
+          <div class="timeline-stage">
+            <div class="timeline-odometer" aria-hidden="true">
+              <div class="odometer-track" id="odometer-track"></div>
+            </div>
+            <div class="timeline-items" id="timeline-items"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-milestone" id="milestone">
+        <div class="milestone-inner">
+          <p class="eyebrow" id="milestone-eyebrow"></p>
+          <div class="milestone-stat" id="milestone-stat"></div>
+          <p class="milestone-desc" id="milestone-desc"></p>
+        </div>
+      </section>
+
+      <section class="section-values" id="values">
+        <div class="values-header">
+          <p class="eyebrow" id="values-eyebrow"></p>
+          <h2 class="section-title" id="values-title"></h2>
+        </div>
+        <div class="values-list" id="values-list"></div>
+      </section>
+
+      <footer class="site-footer" id="contact">
+        <p class="eyebrow" id="footer-eyebrow"></p>
+        <h2 class="footer-title" id="footer-title"></h2>
+        <button type="button" class="pill-btn footer-cta-btn" id="open-newsletter-btn"></button>
+        <div class="footer-meta" id="footer-meta"></div>
+      </footer>
+    </main>
+
+    <div class="modal-backdrop modal-dark" id="video-modal" aria-hidden="true">
+      <div class="video-modal-frame">
+        <button type="button" class="close-btn close-light" id="close-video-btn" aria-label="Close video">✕</button>
+        <div class="video-stage" id="video-stage"></div>
+        <div class="video-control-pill">
+          <button type="button" id="video-play-toggle">⏸</button>
+          <span id="video-timer">00:00</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop modal-light" id="interviews-modal" aria-hidden="true">
+      <button type="button" class="close-btn modal-top-close" id="close-interviews-btn" aria-label="Close interviews">✕</button>
+      <div class="interviews-modal-grid">
+        <div class="interview-stage">
+          <div class="interview-visual" id="interview-visual"></div>
+          <div class="interview-keyword serif-italic" id="interview-keyword"></div>
+          <div class="interview-quote-box">
+            <h3 id="interview-active-name"></h3>
+            <p class="interview-role" id="interview-active-role"></p>
+            <blockquote id="interview-active-quote"></blockquote>
+          </div>
+        </div>
+        <div class="interview-marquee-col">
+          <div class="marquee-viewport">
+            <ul class="marquee-track" id="interview-marquee-track"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop modal-crimson" id="newsletter-modal" aria-hidden="true">
+      <div class="newsletter-card">
+        <button type="button" class="close-btn" id="close-newsletter-btn" aria-label="Close form">✕</button>
+        <p class="eyebrow" id="nl-eyebrow"></p>
+        <h3 class="nl-title" id="nl-title"></h3>
+        <form class="nl-form" id="newsletter-form">
+          <div class="nl-row">
+            <input type="text" name="firstName" required id="nl-first-name" />
+            <input type="text" name="lastName" required id="nl-last-name" />
+          </div>
+          <input type="email" name="email" required id="nl-email" />
+          <input type="tel" name="phone" id="nl-phone" />
+          <label class="nl-check">
+            <input type="checkbox" required />
+            <span id="nl-consent"></span>
+          </label>
+          <button type="submit" class="pill-btn nl-submit-btn" id="nl-submit"></button>
+          <p class="nl-status" id="nl-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
